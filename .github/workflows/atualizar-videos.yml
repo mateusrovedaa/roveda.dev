@@ -1,0 +1,22 @@
+name: Atualizar vídeos
+
+# A lista de vídeos da home é lida do RSS do YouTube só durante o build. Este cron pede
+# um novo build ao Cloudflare Pages toda sexta, para a home não ficar parada entre posts.
+#
+# Segredo necessário (Settings > Secrets and variables > Actions):
+#   CLOUDFLARE_DEPLOY_HOOK  URL criada em Cloudflare Pages > Settings > Builds > Deploy hooks
+
+on:
+  schedule:
+    - cron: "0 21 * * 5" # sextas, 18h de Brasília
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - run: curl -fsS -X POST "$HOOK"
+        env:
+          HOOK: ${{ secrets.CLOUDFLARE_DEPLOY_HOOK }}
