@@ -58,7 +58,7 @@ Acredito que o objetivo foi atendido, os grupos aplicaram harness como Claude Co
 
 ## Os projetos da turma de quarta
 
-Aqui fica o registro de cada projeto, com o grupo e a home que está em produção. Quando a turma de segunda apresentar, eu atualizo esta lista com os projetos de lá.
+Aqui fica o registro de cada projeto, com o grupo e a home que está em produção. Os projetos da turma de segunda vêm logo depois.
 
 ### Giongo & Raguzzoni · advocacia
 
@@ -108,6 +108,60 @@ Grupo: Airton Costa Junior, Cauã Primon, João Camilo Mallmann e Luiz Gustavo M
 
 ![Home do catálogo digital do Empório Henz](/images/uploads/lab-web-2026b-home-henz.jpg)
 
+## Os projetos da turma de segunda
+
+Atualização de 23/12: na segunda-feira, 14/12, foi a vez da turma de segunda fazer a entrega final, com os mesmos seis clientes e outros seis grupos. Como prometido, fica aqui o registro de cada projeto, também com o grupo e a home que está em produção.
+
+![Grupo da ConAle, da turma de segunda, apresentando o projeto](/images/uploads/lab-web-2026b-seg-conale.jpg)
+
+### Giongo & Raguzzoni · advocacia
+
+O site institucional do escritório, com notícias e agendamento de consulta integrado ao Google Calendar, e um painel em que a equipe acompanha clientes, processos e documentos.
+
+Grupo: Diogo Wagner, Gabriel Henrique Dalmoro e Henrique Dall Orsoletta Brandt.
+
+![Home do site da Giongo & Raguzzoni, da turma de segunda](/images/uploads/lab-web-2026b-seg-home-giongo.jpg)
+
+### ConAle · contabilidade para profissionais da saúde
+
+O site institucional, com simuladores e formulários de contato, e um painel em que a equipe faz a triagem de quem chega, acompanha cada contato e o converte em cliente.
+
+Grupo: Cezar Garcia, João Agostini, Luiz Panis e Pedro Sulzbach.
+
+![Home do site da ConAle, com os simuladores no menu](/images/uploads/lab-web-2026b-seg-home-conale.jpg)
+
+### TechPro · segurança e automação
+
+O site institucional e um sistema interno que leva cada pedido da solicitação ao orçamento e à visita, com permissões por tipo de usuário.
+
+Grupo: Marcos Roberto Forchezato Filho, Matheus Capalonga Di Domenico e Matheus Endler Leandro.
+
+![Home do site da TechPro, da turma de segunda](/images/uploads/lab-web-2026b-seg-home-techpro.jpg)
+
+### Ótica Viser · ótica e visagismo
+
+O site institucional e um painel interno em que a ótica registra agendamentos, vendas e o pós-venda de cada cliente.
+
+Grupo: Erick Hunscher, Leonardo Weiand e Talisson Costa.
+
+![Home do site da Ótica Viser, da turma de segunda](/images/uploads/lab-web-2026b-seg-home-viser.jpg)
+
+### Bruxel Piscinas · produtos e manutenção de piscinas
+
+Um site em três partes: o Piscinator, em que o cliente conta o que vê na piscina, informa os litros e recebe qual produto usar e quanto; a loja virtual, com carrinho e pedido que segue para o WhatsApp da loja; e o painel da equipe, com produtos, regras, clientes, pedidos e o relatório mensal.
+
+Grupo: Henrique Araujo de Medeiros, Murilo Coimbra da Costa Leite e Paulo Ricardo Campos Batista.
+
+![Home do site da Bruxel Piscinas, com o Piscinator e a loja virtual no menu](/images/uploads/lab-web-2026b-seg-home-bruxel.jpg)
+
+### Empório Henz · móveis com entrega e montagem
+
+Um catálogo digital em que o visitante navega sem cadastro e, com conta, salva produtos em pastas e favoritos, com pedido pelo WhatsApp e um painel em que a loja cadastra produtos, categorias, preços, variações e imagens.
+
+Grupo: Guilherme Augusto Weissheimer, Lorenzo Ferreira Hoerlle e Matheus Augusto Lemes.
+
+![Home do catálogo digital do Empório Henz, da turma de segunda](/images/uploads/lab-web-2026b-seg-home-henz.jpg)
+
 ## E do lado do professor, afinal o teste é válido também..
 
 A disciplina também foi montada com apoio em IA. Tenho um repositório privado, operado por skills, em que planos de aula, slides, exercícios e notícias para a aula saem de um harness (que carinhosamente chamei de tutor). A regra lá é a mesma que cobro dos estudantes: eu gero o rascunho e a IA faz o polimento e renderiza os slides.
@@ -125,7 +179,7 @@ O reflexo apareceu na avaliação institucional. Nas duas turmas, a clareza dos 
 E outro, sobre o trabalho em grupo:
 > Fora que trabalhamos com grupos, como seria em uma empresa.
 
-A turma de segunda está indo pelo mesmo caminho, com os mesmos seis clientes, e posteriormente eu volto aqui para contar.
+A turma de segunda fechou o semestre em 14/12, com os mesmos seis clientes, e os projetos dela já estão registrados aqui em cima.
 
 Obrigado ao CDL, ao curso de Design, às empresas que toparam e, principalmente, aos estudantes.
 
