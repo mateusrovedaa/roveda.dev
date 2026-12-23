@@ -21,7 +21,7 @@ Na quarta-feira, 25/11, a turma de quarta de Laboratório de Programação para 
 
 ## De onde vieram os projetos
 
-Os projetos vieram de uma parceria com o CDL e com o curso de Design, da Univates. Antes de chegar na minha disciplina, cada empresa passou pelos estudantes do Design, guiados pelos professores Rodrigo Brod e Luis Werlang, que fizeram as entrevistas, criaram a marca e o logo e desenharam o site no Figma. Esse material foi o nosso ponto de partida: o trabalho dos grupos foi implementar esse front e construir o sistema que o design pressupõe e não mostra.
+Os projetos vieram de uma parceria com o CDL e com o curso de Design, da Univates. Antes de chegar na minha disciplina, cada empresa passou pelos estudantes do Design, guiados pelos professores Rodrigo Brod, Luis Werlang e Josi da Costa Heissler, que fizeram as entrevistas, criaram a marca e o logo e desenharam o site no Figma. Esse material foi o nosso ponto de partida: o trabalho dos grupos foi implementar esse front e construir o sistema que o design pressupõe e não mostra.
 
 Foram seis clientes, cada um atendido por dois grupos, um em cada turma (segunda e quarta):
 
