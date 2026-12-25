@@ -18,7 +18,7 @@ Meu HD externo morreu depois de 5 anos guardando vídeos e backups do Nextcloud.
 
 ![hd-externo](/images/uploads/hd-externo.png)
 
-HD externo é um disco rígido em case USB (ou Type-C) para levar arquivos ou fazer backup, como fotos e vídeos de viagem. Usei um por 5 anos para guardar vídeos e uma cópia do [Nextcloud](https://roveeb.com/como-guardo-meus-dados-na-nuvem/). Funcionou bem, mas exige cuidado no transporte por ser mecânico.
+HD externo é um disco rígido em case USB (ou Type-C) para levar arquivos ou fazer backup, como fotos e vídeos de viagem. Usei um por 5 anos para guardar vídeos e uma cópia do [Nextcloud](https://roveda.dev/post/como-guardo-meus-dados/). Funcionou bem, mas exige cuidado no transporte por ser mecânico.
 
 Um dia ele parou de funcionar. Abri para entender. Com ajuda do [Régis Tomkiel](https://www.youtube.com/@TomkielTV) consegui uma controladora parecida com a da foto abaixo. A ideia era trocar e recuperar os arquivos, mas ao abrir o case vi que a controladora era soldada no disco e não dava para trocar sem um trabalho que não valia a pena. Eu já tinha cópia em outro lugar.
 

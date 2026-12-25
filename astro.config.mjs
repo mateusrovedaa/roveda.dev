@@ -9,7 +9,7 @@ import react from '@astrojs/react';
 // https://astro.build/config
 export default defineConfig({
   output: 'static',
-  site: 'https://roveeb.com',
+  site: 'https://roveda.dev',
   build: { inlineStylesheets: 'always' },
   integrations: [pagefind(), sitemap(), react()],
   vite: {
