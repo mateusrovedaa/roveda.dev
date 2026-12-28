@@ -1,6 +1,6 @@
-# roveeb.com
+# roveda.dev
 
-Código fonte do [roveeb.com](https://roveeb.com), construído com Astro.
+Código fonte do [roveda.dev](https://roveda.dev), construído com Astro.
 
 ## Desenvolvimento
 

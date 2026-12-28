@@ -55,7 +55,7 @@ function parseRSS(xml: string): YTVideo[] {
 export async function getLatestVideos(limit = 6): Promise<YTVideo[]> {
   try {
     const res = await fetch(RSS_URL, {
-      headers: { "User-Agent": "RoveebBot/1.0 (+https://roveeb.com)" },
+      headers: { "User-Agent": "RoveebBot/1.0 (+https://roveda.dev)" },
     });
     if (!res.ok) throw new Error(`RSS ${res.status}`);
     const xml = await res.text();
